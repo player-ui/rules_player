@@ -1,3 +1,15 @@
+# v2.9.1 (Thu Dec 17 2026)
+
+#### 🐛 Bug Fix
+
+- update pnpm min release [#123](https://github.com/player-ui/rules_player/pull/123) ([@spentacular](https://github.com/spentacular))
+
+#### Authors: 1
+
+- Spencer Hamm ([@spentacular](https://github.com/spentacular))
+
+---
+
 # v2.9.0 (Fri Sep 25 2026)
 
 #### 🚀 Enhancement
